@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Sage HR (Sage Global Cloud HR)](https://sage.com)**  
-
-  Cloud HR management platform tailored for global SMEs offering modular leave management, performance reviews, shift scheduling, and expense tracking.
-
-
-
-- **[HiBob (Bob)](https://hibob.com)**  
-
-  Modern, culture-first cloud HRIS engineered for distributed and multinational teams with localized workflows, compensation management, and org-wide analytics.
-
-
-
-- **[Deel HR](https://deel.com)**  
-
-  Global-first HRIS designed for international workforces, supporting EOR, global contractors, multi-country compliance, visa tracking, and unified org charts.
-
-
-
-- **[Rippling Global HRIS](https://rippling.com)**  
-
-  Unified workforce platform automating global HR, IT device provisioning, multi-currency payroll, and localized policy enforcement from a single employee graph.
-
-
-
-- **[Workday HCM](https://workday.com)**  
-
-  Enterprise cloud human capital management suite offering global core HR, workforce planning, talent management, and cross-border compliance analytics.
-
-
-
-- **[SAP SuccessFactors](https://sap.com)**  
-
-  Global enterprise cloud HR suite supporting localized compliance across 100+ countries, employee central records, learning, and succession planning.
-
-
-
-- **[BambooHR](https://bamboohr.com)**  
-
-  Cloud HRIS built for growing organizations with centralized employee records, applicant tracking (ATS), automated onboarding, and PTO workflows.
-
-
-
-- **[Personio](https://personio.com)**  
-
-  All-in-one European-focused cloud HR platform streamlining recruiting, multi-entity employee data, absence tracking, and preliminary payroll preparation.
-
-
-
-- **[Remote HRIS](https://remote.com)**  
-
-  Global HR platform enabling companies to manage distributed employees, international contractors, localized benefits, and global compliance in one system.
-
-
-
-- **[Oyster HR](https://oysterhr.com)**  
-
-  Global employment and HR platform simplifying cross-border hiring, localized contracts, multi-country onboarding, and distributed team administration.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Sage HR (Sage Global Cloud HR)](https://sage.com)** | Cloud HR management platform tailored for global SMEs offering modular leave management, performance reviews, shift scheduling, and expense tracking. | Starts at **$6.50–$8.00 / employee / month** (Core HR + Leave Management) | **30-day free trial** (no credit card required; includes demo data or your own employee data; auto-expires). |
+| **[HiBob (Bob)](https://hibob.com)** | Modern, culture-first cloud HRIS engineered for distributed and multinational teams with localized workflows, compensation management, and org-wide analytics. | Starts at **~$16–$25 / employee / month** (quote-based, varies by headcount & modules) | **No free tier or self-service free trial** (sales-led custom demo only). |
+| **[Deel HR](https://deel.com)** | Global-first HRIS designed for international workforces, supporting EOR, global contractors, multi-country compliance, visa tracking, and unified org charts. | **Free** for Core HR; paid HR upgrades start at **$19 / employee / month** (Advanced HR), **$49 / contractor / month**, **$599 / employee / month** (EOR) | **Free forever** for Core HR (up to **200 employees**; includes directories, org charts, time-off, and basic reporting). |
+| **[Rippling Global HRIS](https://rippling.com)** | Unified workforce platform automating global HR, IT device provisioning, multi-currency payroll, and localized policy enforcement from a single employee graph. | Starts at **$8 / employee / month** (+ ~$40/month base platform fee) | **No free tier or self-service free trial** (sales-led live demo only; occasional startup promos). |
+| **[Workday HCM](https://workday.com)** | Enterprise cloud human capital management suite offering global core HR, workforce planning, talent management, and cross-border compliance analytics. | Starts at **~$14–$42 / employee / month** (Core HCM at enterprise scale; full suite $100–$220+ PEPM) | **No free trial** for Core Workday HCM (guided sales demo only; **30-day free trial** available for Workday Adaptive Planning). |
+| **[SAP SuccessFactors](https://sap.com)** | Global enterprise cloud HR suite supporting localized compliance across 100+ countries, employee central records, learning, and succession planning. | Individual modules start at **$1.85–$11+ / user / month** (Employee Central ~$4.38/user/mo; full suite ~$28–$38+ PEPM) | **30-day free trial** (shared-tenant guided experience with sample data; no admin config, custom integrations, or mobile access). |
+| **[BambooHR](https://bamboohr.com)** | Cloud HRIS built for growing organizations with centralized employee records, applicant tracking (ATS), automated onboarding, and PTO workflows. | Starts at **$10 / employee / month** (Core Plan, >25 employees) or **$250 / month** flat rate (≤25 employees) | **7-day free trial** (no credit card required; full platform feature exploration). |
+| **[Personio](https://personio.com)** | All-in-one European-focused cloud HR platform streamlining recruiting, multi-entity employee data, absence tracking, and preliminary payroll preparation. | Starts at **~$3–$5 USD (€7.60+) / employee / month** (Core, 12-month minimum commitment + setup fee) | **14-day free trial** (no credit card required; pre-filled with sample data or upload your own; auto-expires). |
+| **[Remote HRIS](https://remote.com)** | Global HR platform enabling companies to manage distributed employees, international contractors, localized benefits, and global compliance in one system. | **Free** for Core HRIS; **$29 / contractor / month** (Standard); **$599 / employee / month** (EOR, annual) | **Free forever** for Remote HRIS (centralized employee records, documents, time-off tracking, and basic HR workflows for direct employees). |
+| **[Oyster HR](https://oysterhr.com)** | Global employment and HR platform simplifying cross-border hiring, localized contracts, multi-country onboarding, and distributed team administration. | Starts at **$29 / contractor / month** (Global Contractors) or **$599 / employee / month** (EOR, annual) | **30-day free trial** for Global Contractors (waives $29/contractor platform fee for 1st month); **no free trial** for EOR. |
 
 
 
