@@ -8,6 +8,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Global-Cloud-HRIS/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Global-Cloud-HRIS?style=flat-square&logo=github&color=gold" alt="GitHub Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-Cloud-HRIS/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Global-Cloud-HRIS?style=flat-square&logo=github&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Global-Cloud-HRIS/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🌍 Awesome Global Cloud HRIS
@@ -158,6 +159,22 @@ The global Cloud HRIS / Human Capital Management (HCM) software market is valued
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Global Cloud HRIS deployments must comply with international employment laws, cross-border data transfer rules, and privacy regulations (GDPR, India DPDP Act, CCPA, HIPAA).
 - Self-hosted open-source HR platforms require strict role-based access control (RBAC), encryption at rest/in transit, audit logging, and regular security patching to protect sensitive employee PII.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Cloud-HRIS&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Cloud-HRIS&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for exploring **Awesome Global Cloud HRIS**! If you found this directory helpful, please consider:
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing new platforms or updates
+- 📢 **Sharing** it with your People Ops, HRIS, or engineering network
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
